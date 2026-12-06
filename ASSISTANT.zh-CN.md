@@ -3,7 +3,7 @@
 用三层定向笔触重绘照片，与原图对照后呈现署名标题，适合摄影与艺术展示。
 
 模板与完整下载: https://motiongit.com/@prism-studio/visual-art-d-brushwork
-版本: 2.6.7
+版本: 2.6.8
 Demo 已公开，下载开放状态以官网为准。
 
 ## 技术资料
